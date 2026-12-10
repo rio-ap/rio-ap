@@ -37,7 +37,7 @@ calculation as fallbacks, exact adhan alarms planned three days ahead, and a Qib
 - Kotlin + Jetpack Compose; the fallback chain and a monthly cache keep times available offline.
 - Alarms are exact when the OS allows it and degrade to a 10-minute window otherwise; the plan is
   rebuilt after reboot, time or timezone changes.
-- In open testing on Google Play — the public site is the preview.
+- In released on Google Play.
 - **Links:** [Website](https://prayerapp.trazire.com)
 
 #### [YouTube Thumbnail Generator](https://thumbnail.trazire.com/thumbnail-generator)
