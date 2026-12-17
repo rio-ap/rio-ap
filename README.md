@@ -11,7 +11,7 @@ Former Senior SDET at **Traveloka**. Previously Senior Software Engineer, Engine
   <a href="mailto:rio.ap7@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-rio.ap7%40gmail.com-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white"></a>
 </p>
 
-<p align="center"><img alt="Open to remote SDET / QA automation roles" src="https://img.shields.io/badge/Open_to_remote_SDET_%2F_QA_automation_roles-6E7781?style=flat-square"></p>
+<!-- <p align="center"><img alt="Open to remote SDET / QA automation roles" src="https://img.shields.io/badge/Open_to_remote_SDET_%2F_QA_automation_roles-6E7781?style=flat-square"></p>-->
 
 ---
 
