@@ -1,8 +1,8 @@
 # Hi, I'm Rio 👋
 
-**Senior SDET** with 10+ years of engineering experience, specializing in test framework design, scalable CI/CD pipelines, and Developer Experience (DevEx).
+**QA Engineer** with 10+ years of engineering experience, specializing in test framework design, scalable CI/CD pipelines, and Developer Experience (DevEx).
 
-Former Senior SDET at **Traveloka**. Previously Senior Software Engineer, Engineering Productivity at **Tokopedia**. Focused on eliminating flaky tests, accelerating release cycles, and building resilient quality systems.
+Currently building quality engineering from the ground up as the first QA Engineer at **Try And Review** (Singapore). Previously Senior SDET at **Traveloka** (Indonesia) and Senior Software Engineer, Engineering Productivity at **Tokopedia** (Indonesia). Focused on eliminating flaky tests, accelerating release cycles, and building resilient quality systems.
 
 <p align="center">
   <a href="https://me.trazire.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-me.trazire.com-0055FF?style=flat-square&amp;logo=googlechrome&amp;logoColor=white"></a>
